@@ -6,7 +6,7 @@ First-year CSE student at **Dayananda Sagar College of Engineering (DSCE), Benga
 - 🌐 **Web & APIs:** Streamlit, Requests, REST & CRUD basics, Postman
 - 🧰 **Tools:** Git, GitHub, VS Code, Streamlit Community Cloud
 - 🌱 **Currently learning:** FastAPI, PostgreSQL, Data Structures & Algorithms, Numpy
-- 📫 **Email:** rhoswen1808@gmail.com
+
 
 ## Education
 
@@ -25,6 +25,10 @@ First-year CSE student at **Dayananda Sagar College of Engineering (DSCE), Benga
 
 - **LeetCode:** https://leetcode.com/u/Void_Za_Warudo/
 - **CodeChef:** https://www.codechef.com/users/drift_zebra_07
+
+## Connect With Me:
+- **LinkedIn**: [Profile](https://www.linkedin.com/in/rhoswen-rodrigues-14073937b/)
+- **Email**: [Email](rhoswen1808@gmail.com)
 
 ## Repository Standards
 All pinned repositories include a `README.md`, a `LICENSE` file, and verified build/run instructions.

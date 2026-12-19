@@ -23,7 +23,7 @@ First-year CSE student at **Dayananda Sagar College of Engineering (DSCE), Benga
 
 ## Competitive Programming & DSA
 
-- **LeetCode:** https://leetcode.com/u/Void_Za_Warudo/
+- **LeetCode:** https://leetcode.com/u/rossie_void/
 - **CodeChef:** https://www.codechef.com/users/drift_zebra_07
 
 ## Connect With Me:

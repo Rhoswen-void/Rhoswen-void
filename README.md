@@ -28,7 +28,7 @@ First-year CSE student at **Dayananda Sagar College of Engineering (DSCE), Benga
 
 ## Connect With Me:
 - **LinkedIn**: [Profile](https://www.linkedin.com/in/rhoswen-rodrigues-14073937b/)
-- **Email**: [Email](rhoswen1808@gmail.com)
+- **Email**: rhoswen1808@gmail.com
 
 ## Repository Standards
 All pinned repositories include a `README.md`, a `LICENSE` file, and verified build/run instructions.
